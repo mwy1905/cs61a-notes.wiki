@@ -48,11 +48,13 @@ else:
             `total, k = total + k, k + 1`
         `return total`<br/>
 **Higher-Order Functions**<br/>
-
+*Functions as Input*, *Functions as general method*, *Functions as returned values*, *Nested functions*. 
+**Recursive Functions:** A functions is called recursive if in the body of the function itself is called.<br/>
+*Normal recursive function*, *Mutual recursive function* and *Tree recursive function*.
 
 1. Objects
 1. Interpreters
 
-### Errors:
+### Errors
 Test incrementally, isolate errors, check your assumptions, consult others.
 
