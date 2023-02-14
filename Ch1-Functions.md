@@ -4,6 +4,7 @@
 **Primitive expression**, one example is a number.  
 `>>> 42`  
 `42`  
+
 Then expressions representing numbers can be combined with mathematic operators to form a **compound expression**.  
 `>>> -1 - 1`  
 `-2` or  
@@ -17,6 +18,8 @@ Python is powerful because it organizes the functions and other quantities into 
 `>>> sqrt(256)`  
 `>>> 16.0`  
 The [Python 3 Library Docs](https://docs.python.org/3/library/index.html) list functions defined by each module.  
+
+
 
 1. Functions
 1. Objects
