@@ -4,7 +4,6 @@
 **Primitive expression**, one example is a number.  
 `>>> 42`  
 `42`  
-
 Then expressions representing numbers can be combined with mathematic operators to form a **compound expression**.  
 `>>> -1 - 1`  
 `-2` or  
