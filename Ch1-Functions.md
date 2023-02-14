@@ -23,6 +23,7 @@ Environments consists of a sequence of frames. And each frame contains bindings,
 ### Functions
 **Designing** of function requests: each function does exactly one job; don't repeat your self; functions should be defined generally.<br />
 **Docstrings** is used to explain the usage of python function.<br/>
+**Doctests:** Python provides a convenient method for placing simple tests directly in the docstring of a function. <br/>
 **Conditional Statement** <br/>
 `if <expression>:
     <suite>
@@ -33,7 +34,6 @@ else:
 **Iteration**<br />
 `while <expression>:
     <suite>` <br />
-**Doctests:** Python provides a convenient method for placing simple tests directly in the docstring of a function. <br/>
 
 `def sum_naturals(n):`
 
@@ -48,7 +48,7 @@ else:
             `total, k = total + k, k + 1`
         `return total`<br/>
 **Higher-Order Functions**<br/>
-*Functions as Input*, *Functions as general method*, *Functions as returned values*, *Nested functions*. 
+*Functions as Input*, *Functions as general method*, *Functions as returned values*, *Nested functions*. <br/>
 **Recursive Functions:** A functions is called recursive if in the body of the function itself is called.<br/>
 *Normal recursive function*, *Mutual recursive function* and *Tree recursive function*.
 
